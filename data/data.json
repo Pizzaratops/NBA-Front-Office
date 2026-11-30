@@ -6023,7 +6023,12 @@
       "waived": [],
       "dead_money": 0,
       "exceptions": {
-        "tpes": [],
+        "tpes": [
+          {
+            "amount": 5336811,
+            "expires": "04.11.27"
+          }
+        ],
         "taxpayer": false,
         "cap_room": false,
         "hard_cap": 209015000,
@@ -6031,7 +6036,7 @@
         "dpe_left": 0,
         "mle_left": 0,
         "roster_charge": 0,
-        "cap_space": null
+        "cap_space": -21234357
       },
       "finances": {
         "fo_hard_cap": 210181846,
@@ -6043,6 +6048,10 @@
           {
             "amount": 1663189,
             "expires": "16.07.27"
+          },
+          {
+            "amount": 5336811,
+            "expires": "04.11.27"
           }
         ]
       }
@@ -7130,6 +7139,14 @@
           {
             "amount": 142866,
             "expires": "07.04.27"
+          },
+          {
+            "amount": 30142073,
+            "expires": "04.11.27"
+          },
+          {
+            "amount": 3234968,
+            "expires": "04.11.27"
           }
         ],
         "taxpayer": false,
@@ -7140,7 +7157,7 @@
         "mle_type": "Non-taxpayer MLE",
         "mle_left": 15044000,
         "roster_charge": 0,
-        "cap_space": null
+        "cap_space": -62521816
       },
       "finances": {
         "fo_hard_cap": 208469929,
@@ -7152,6 +7169,14 @@
           {
             "amount": 142866,
             "expires": "07.04.27"
+          },
+          {
+            "amount": 30142073,
+            "expires": "04.11.27"
+          },
+          {
+            "amount": 3234968,
+            "expires": "04.11.27"
           }
         ]
       }
@@ -7959,7 +7984,12 @@
       ],
       "dead_money": 4000000,
       "exceptions": {
-        "tpes": [],
+        "tpes": [
+          {
+            "amount": 2751035,
+            "expires": "20.11.27"
+          }
+        ],
         "taxpayer": false,
         "cap_room": false,
         "hard_cap": 209015000,
@@ -7968,7 +7998,7 @@
         "mle_type": "Taxpayer MLE",
         "mle_left": 44000,
         "roster_charge": 0,
-        "cap_space": -10052104
+        "cap_space": -12803139
       },
       "finances": {
         "fo_hard_cap": 213636805,
@@ -7976,7 +8006,12 @@
         "hard_cap_trigger": null,
         "mle_status": null,
         "bae_status": null,
-        "tpes": []
+        "tpes": [
+          {
+            "amount": 2751035,
+            "expires": "20.11.27"
+          }
+        ]
       }
     },
     "ORL": {
@@ -13635,7 +13670,7 @@
     "vet_min_2y": 2449421
   },
   "meta": {
-    "last_updated": "2026-11-30T03:53:28.544071+00:00",
+    "last_updated": "2026-11-30T20:05:29.706178+00:00",
     "source": "Google Sheets (auto-fetch)",
     "teams_count": 30,
     "players_count": 441,
