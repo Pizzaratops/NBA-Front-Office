@@ -7316,12 +7316,12 @@
           "flags": null
         },
         {
-          "name": "De'Andre Hunter",
+          "name": "Grant Williams",
           "pos": "SF/PF",
-          "sal_26": 14263450,
-          "sal_27": 14000000,
-          "sal_28": 14000000,
-          "sal_29": 14000000,
+          "sal_26": 15500000,
+          "sal_27": null,
+          "sal_28": null,
+          "sal_29": null,
           "sal_30": null,
           "sal_31": null,
           "qo": null,
@@ -7330,29 +7330,7 @@
           "tradable_alone": false,
           "tradable_agg": false,
           "trade_note": null,
-          "notes": "2019, 2023 LBR wTOR then traded, Jun26 extension",
-          "opt": null,
-          "opt_year": null,
-          "flags": {
-            "29": "NG"
-          }
-        },
-        {
-          "name": "Justin Edwards",
-          "pos": "SG/SF",
-          "sal_26": 5336810,
-          "sal_27": null,
-          "sal_28": null,
-          "sal_29": null,
-          "sal_30": null,
-          "sal_31": null,
-          "qo": null,
-          "bird": "Full",
-          "signed_via": "MLE RFA match",
-          "tradable_alone": false,
-          "tradable_agg": false,
-          "trade_note": null,
-          "notes": "2024 2way, 2025,traded11/5/26",
+          "notes": "2019, 2022 rookie extension",
           "opt": null,
           "opt_year": null,
           "flags": null
@@ -7513,7 +7491,7 @@
           }
         }
       ],
-      "total_salary": 205272449,
+      "total_salary": 201172188,
       "two_way": [
         {
           "name": "Javon Small",
@@ -7554,16 +7532,16 @@
         "taxpayer": true,
         "cap_room": false,
         "hard_cap": 209015000,
-        "bae_left": 3742550,
+        "bae_left": 5477000,
         "dpe_left": 0,
         "mle_type": "Non-taxpayer MLE",
-        "mle_left": 3742550,
+        "mle_left": 7842811,
         "roster_charge": 0,
-        "cap_space": -60042046
+        "cap_space": -61776496
       },
       "finances": {
         "fo_hard_cap": 219970768,
-        "salary_wo_holds": 205272449,
+        "salary_wo_holds": 201172188,
         "hard_cap_trigger": "07.04.26",
         "mle_status": null,
         "bae_status": null,
@@ -7587,6 +7565,10 @@
           {
             "amount": 5478480,
             "expires": "01.08.2027"
+          },
+          {
+            "amount": 5336811,
+            "expires": "06.12.27"
           }
         ]
       }
@@ -10430,6 +10412,26 @@
           }
         },
         {
+          "name": "Justin Edwards",
+          "pos": "SG/SF",
+          "sal_26": 5336810,
+          "sal_27": null,
+          "sal_28": null,
+          "sal_29": null,
+          "sal_30": null,
+          "sal_31": null,
+          "qo": null,
+          "bird": "Full",
+          "signed_via": "MLE RFA match",
+          "tradable_alone": false,
+          "tradable_agg": false,
+          "trade_note": null,
+          "notes": "2024 2way, 2025,traded11/5/26",
+          "opt": null,
+          "opt_year": null,
+          "flags": null
+        },
+        {
           "name": "Jabari Walker",
           "pos": "SF/PF/C",
           "sal_26": 2449421,
@@ -10470,24 +10472,26 @@
           "flags": null
         },
         {
-          "name": "Grant Williams",
+          "name": "De'Andre Hunter",
           "pos": "SF/PF",
-          "sal_26": 15500000,
-          "sal_27": null,
-          "sal_28": null,
-          "sal_29": null,
+          "sal_26": 14263450,
+          "sal_27": 14000000,
+          "sal_28": 14000000,
+          "sal_29": 14000000,
           "sal_30": null,
           "sal_31": null,
-          "qo": 6268172,
+          "qo": null,
           "bird": "Full",
           "signed_via": "1st Round Pick",
           "tradable_alone": false,
           "tradable_agg": false,
           "trade_note": null,
-          "notes": "2019, 2022 rookie extension",
+          "notes": "2019, 2023 LBR wTOR then traded, Jun26 extension",
           "opt": null,
           "opt_year": null,
-          "flags": null
+          "flags": {
+            "29": "NG"
+          }
         },
         {
           "name": "Ryan Conwell",
@@ -10576,7 +10580,7 @@
           }
         }
       ],
-      "total_salary": 201152605,
+      "total_salary": 205252866,
       "two_way": [
         {
           "name": "Chris Youngblood",
@@ -10630,16 +10634,16 @@
         "taxpayer": true,
         "cap_room": false,
         "hard_cap": 209015000,
-        "bae_left": 5477000,
+        "bae_left": 3762133,
         "dpe_left": 0,
         "mle_type": "Non-taxpayer MLE",
-        "mle_left": 7862394,
+        "mle_left": 0,
         "roster_charge": 0,
-        "cap_space": -73521730
+        "cap_space": -68044730
       },
       "finances": {
         "fo_hard_cap": 211000401,
-        "salary_wo_holds": 201152605,
+        "salary_wo_holds": 205252866,
         "hard_cap_trigger": "01.07.26",
         "mle_status": null,
         "bae_status": null,
@@ -10671,6 +10675,10 @@
           {
             "amount": 3017923,
             "expires": "15.07.27"
+          },
+          {
+            "amount": 1236550,
+            "expires": "06.12.27"
           }
         ]
       }
@@ -13670,7 +13678,7 @@
     "vet_min_2y": 2449421
   },
   "meta": {
-    "last_updated": "2026-12-07T03:57:24.596360+00:00",
+    "last_updated": "2026-12-07T20:39:34.973623+00:00",
     "source": "Google Sheets (auto-fetch)",
     "teams_count": 30,
     "players_count": 441,
