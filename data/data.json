@@ -4661,6 +4661,26 @@
           "flags": null
         },
         {
+          "name": "Tyler Herro",
+          "pos": "SG",
+          "sal_26": 25075000,
+          "sal_27": null,
+          "sal_28": null,
+          "sal_29": null,
+          "sal_30": null,
+          "sal_31": null,
+          "qo": null,
+          "bird": "Full",
+          "signed_via": "Cap Space",
+          "tradable_alone": false,
+          "tradable_agg": false,
+          "trade_note": null,
+          "notes": "2023.0",
+          "opt": null,
+          "opt_year": null,
+          "flags": null
+        },
+        {
           "name": "Sam Merrill",
           "pos": "SG",
           "sal_26": 6500000,
@@ -4701,26 +4721,6 @@
           "flags": {
             "27": "NG"
           }
-        },
-        {
-          "name": "Moses Moody",
-          "pos": "SG/SF",
-          "sal_26": 14809200,
-          "sal_27": 15514400,
-          "sal_28": null,
-          "sal_29": null,
-          "sal_30": null,
-          "sal_31": null,
-          "qo": null,
-          "bird": "Full",
-          "signed_via": "1st Round Pick",
-          "tradable_alone": false,
-          "tradable_agg": false,
-          "trade_note": null,
-          "notes": "2021, 2024 extension",
-          "opt": null,
-          "opt_year": null,
-          "flags": null
         },
         {
           "name": "Cameron Carr",
@@ -4889,29 +4889,9 @@
           "opt": null,
           "opt_year": null,
           "flags": null
-        },
-        {
-          "name": "Mouhamed Gueye",
-          "pos": "PF/C",
-          "sal_26": 3465000,
-          "sal_27": null,
-          "sal_28": null,
-          "sal_29": null,
-          "sal_30": null,
-          "sal_31": null,
-          "qo": null,
-          "bird": "Early",
-          "signed_via": "BAE",
-          "tradable_alone": false,
-          "tradable_agg": false,
-          "trade_note": null,
-          "notes": "2025.0",
-          "opt": null,
-          "opt_year": null,
-          "flags": null
         }
       ],
-      "total_salary": 179207497,
+      "total_salary": 186008297,
       "two_way": [
         {
           "name": "Rocco Zikarsky",
@@ -4957,11 +4937,11 @@
         "mle_type": "Room MLE",
         "mle_left": 0,
         "roster_charge": 0,
-        "cap_space": -14246497
+        "cap_space": -21047297
       },
       "finances": {
         "fo_hard_cap": 217356167,
-        "salary_wo_holds": 179207497,
+        "salary_wo_holds": 186008297,
         "hard_cap_trigger": null,
         "mle_status": "lost",
         "bae_status": "used on Mo Gueye",
@@ -5685,26 +5665,6 @@
       "gm": "Hornies",
       "players": [
         {
-          "name": "Keon Ellis",
-          "pos": "SG",
-          "sal_26": 7983000,
-          "sal_27": null,
-          "sal_28": null,
-          "sal_29": null,
-          "sal_30": null,
-          "sal_31": null,
-          "qo": null,
-          "bird": "Full",
-          "signed_via": "Room MLE",
-          "tradable_alone": false,
-          "tradable_agg": false,
-          "trade_note": null,
-          "notes": "2024.0",
-          "opt": null,
-          "opt_year": null,
-          "flags": null
-        },
-        {
           "name": "Dejounte Murray",
           "pos": "PG/SG",
           "sal_26": 47142073,
@@ -5917,6 +5877,26 @@
           }
         },
         {
+          "name": "Grant Williams",
+          "pos": "SF/PF",
+          "sal_26": 15500000,
+          "sal_27": null,
+          "sal_28": null,
+          "sal_29": null,
+          "sal_30": null,
+          "sal_31": null,
+          "qo": null,
+          "bird": "Full",
+          "signed_via": "1st Round Pick",
+          "tradable_alone": false,
+          "tradable_agg": false,
+          "trade_note": null,
+          "notes": "2019, 2022 rookie extension",
+          "opt": null,
+          "opt_year": null,
+          "flags": null
+        },
+        {
           "name": "Donovan Clingan",
           "pos": "C",
           "sal_26": 8280525,
@@ -5999,7 +5979,7 @@
           "flags": null
         }
       ],
-      "total_salary": 179195357,
+      "total_salary": 186712357,
       "two_way": [],
       "waived": [],
       "dead_money": 0,
@@ -6017,11 +5997,11 @@
         "dpe_left": 0,
         "mle_left": 0,
         "roster_charge": 0,
-        "cap_space": -21234357
+        "cap_space": -28751357
       },
       "finances": {
         "fo_hard_cap": 210181846,
-        "salary_wo_holds": 179195357,
+        "salary_wo_holds": 186712357,
         "hard_cap_trigger": "16.07.26",
         "mle_status": "lost",
         "bae_status": "lost",
@@ -6822,26 +6802,6 @@
       "gm": "Nathan",
       "players": [
         {
-          "name": "Tyler Herro",
-          "pos": "SG",
-          "sal_26": 25075000,
-          "sal_27": null,
-          "sal_28": null,
-          "sal_29": null,
-          "sal_30": null,
-          "sal_31": null,
-          "qo": null,
-          "bird": "Full",
-          "signed_via": "Cap Space",
-          "tradable_alone": false,
-          "tradable_agg": false,
-          "trade_note": null,
-          "notes": "2023.0",
-          "opt": null,
-          "opt_year": null,
-          "flags": null
-        },
-        {
           "name": "Brayden Burries",
           "pos": "PG/SG",
           "sal_26": 6096240,
@@ -6865,26 +6825,6 @@
           }
         },
         {
-          "name": "Fred VanVleet",
-          "pos": "PG",
-          "sal_26": 19000000,
-          "sal_27": 19000000,
-          "sal_28": 19000000,
-          "sal_29": null,
-          "sal_30": null,
-          "sal_31": null,
-          "qo": null,
-          "bird": "Full",
-          "signed_via": "s&t LBR",
-          "tradable_alone": false,
-          "tradable_agg": false,
-          "trade_note": null,
-          "notes": "2022, 2026",
-          "opt": null,
-          "opt_year": null,
-          "flags": null
-        },
-        {
           "name": "Dalton Knecht",
           "pos": "SG",
           "sal_26": 6365615,
@@ -6900,6 +6840,26 @@
           "tradable_agg": false,
           "trade_note": null,
           "notes": "2024, 4th year declined",
+          "opt": null,
+          "opt_year": null,
+          "flags": null
+        },
+        {
+          "name": "Desmond Bane",
+          "pos": "SG/SF",
+          "sal_26": 40770520,
+          "sal_27": 43582280,
+          "sal_28": 46394040,
+          "sal_29": null,
+          "sal_30": null,
+          "sal_31": null,
+          "qo": null,
+          "bird": "Full",
+          "signed_via": "LBR",
+          "tradable_alone": false,
+          "tradable_agg": false,
+          "trade_note": null,
+          "notes": "2020, 2024",
           "opt": null,
           "opt_year": null,
           "flags": null
@@ -6960,6 +6920,26 @@
           "qo": null,
           "bird": "Full",
           "signed_via": "Cap Space",
+          "tradable_alone": false,
+          "tradable_agg": false,
+          "trade_note": null,
+          "notes": "2025.0",
+          "opt": null,
+          "opt_year": null,
+          "flags": null
+        },
+        {
+          "name": "Mouhamed Gueye",
+          "pos": "PF/C",
+          "sal_26": 3465000,
+          "sal_27": null,
+          "sal_28": null,
+          "sal_29": null,
+          "sal_30": null,
+          "sal_31": null,
+          "qo": null,
+          "bird": "Early",
+          "signed_via": "BAE",
           "tradable_alone": false,
           "tradable_agg": false,
           "trade_note": null,
@@ -7119,7 +7099,7 @@
           }
         }
       ],
-      "total_salary": 173441909,
+      "total_salary": 173602429,
       "two_way": [
         {
           "name": "Amari Williams",
@@ -7157,11 +7137,11 @@
         "mle_type": "Non-taxpayer MLE",
         "mle_left": 15044000,
         "roster_charge": 0,
-        "cap_space": -62521816
+        "cap_space": -62682336
       },
       "finances": {
         "fo_hard_cap": 208469929,
-        "salary_wo_holds": 173441909,
+        "salary_wo_holds": 173602429,
         "hard_cap_trigger": "01.07.26",
         "mle_status": null,
         "bae_status": null,
@@ -7232,6 +7212,26 @@
           "flags": null
         },
         {
+          "name": "Keon Ellis",
+          "pos": "SG",
+          "sal_26": 7983000,
+          "sal_27": null,
+          "sal_28": null,
+          "sal_29": null,
+          "sal_30": null,
+          "sal_31": null,
+          "qo": null,
+          "bird": "Full",
+          "signed_via": "Room MLE",
+          "tradable_alone": false,
+          "tradable_agg": false,
+          "trade_note": null,
+          "notes": "2024.0",
+          "opt": null,
+          "opt_year": null,
+          "flags": null
+        },
+        {
           "name": "Jeremiah Fears",
           "pos": "PG",
           "sal_26": 7896042,
@@ -7276,21 +7276,21 @@
           }
         },
         {
-          "name": "Desmond Bane",
-          "pos": "SG/SF",
-          "sal_26": 40770520,
-          "sal_27": 43582280,
-          "sal_28": 46394040,
+          "name": "Fred VanVleet",
+          "pos": "PG",
+          "sal_26": 19000000,
+          "sal_27": 19000000,
+          "sal_28": 19000000,
           "sal_29": null,
           "sal_30": null,
           "sal_31": null,
           "qo": null,
           "bird": "Full",
-          "signed_via": "LBR",
+          "signed_via": "s&t LBR",
           "tradable_alone": false,
           "tradable_agg": false,
           "trade_note": null,
-          "notes": "2020, 2024",
+          "notes": "2022, 2026",
           "opt": null,
           "opt_year": null,
           "flags": null
@@ -7316,10 +7316,10 @@
           "flags": null
         },
         {
-          "name": "Grant Williams",
-          "pos": "SF/PF",
-          "sal_26": 15500000,
-          "sal_27": null,
+          "name": "Moses Moody",
+          "pos": "SG/SF",
+          "sal_26": 14809200,
+          "sal_27": 15514400,
           "sal_28": null,
           "sal_29": null,
           "sal_30": null,
@@ -7330,7 +7330,7 @@
           "tradable_alone": false,
           "tradable_agg": false,
           "trade_note": null,
-          "notes": "2019, 2022 rookie extension",
+          "notes": "2021, 2024 extension",
           "opt": null,
           "opt_year": null,
           "flags": null
@@ -7490,7 +7490,7 @@
           }
         }
       ],
-      "total_salary": 201172188,
+      "total_salary": 186693868,
       "two_way": [
         {
           "name": "Javon Small",
@@ -7528,19 +7528,19 @@
             "expires": "01.08.2027"
           }
         ],
-        "taxpayer": true,
+        "taxpayer": false,
         "cap_room": false,
         "hard_cap": 209015000,
         "bae_left": 5477000,
         "dpe_left": 0,
         "mle_type": "Non-taxpayer MLE",
-        "mle_left": 7842811,
+        "mle_left": 15044000,
         "roster_charge": 0,
-        "cap_space": -61776496
+        "cap_space": -54499364
       },
       "finances": {
         "fo_hard_cap": 219970768,
-        "salary_wo_holds": 201172188,
+        "salary_wo_holds": 186693868,
         "hard_cap_trigger": "07.04.26",
         "mle_status": null,
         "bae_status": null,
@@ -7568,6 +7568,14 @@
           {
             "amount": 5336811,
             "expires": "06.12.27"
+          },
+          {
+            "amount": 7517000,
+            "expires": "12.12.27"
+          },
+          {
+            "amount": 21770520,
+            "expires": "15.12.27"
           }
         ]
       }
@@ -11509,7 +11517,7 @@
       "name": "Fred VanVleet",
       "age": null,
       "fpg": 86.3,
-      "signed_team": "NOP"
+      "signed_team": "NY"
     },
     {
       "name": "Jabari Smith",
@@ -13661,7 +13669,7 @@
     "vet_min_2y": 2449421
   },
   "meta": {
-    "last_updated": "2026-12-19T01:50:07.629818+00:00",
+    "last_updated": "2026-12-19T13:02:28.590224+00:00",
     "source": "Google Sheets (auto-fetch)",
     "teams_count": 30,
     "players_count": 442,
