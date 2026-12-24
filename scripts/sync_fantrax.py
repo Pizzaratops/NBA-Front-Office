@@ -25,6 +25,7 @@ import os
 import re
 import sys
 import unicodedata
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone, timedelta
 
@@ -46,7 +47,11 @@ def get(endpoint):
             if f.startswith(key):
                 return json.load(open(os.path.join(local, f), encoding="utf-8"))
         raise FileNotFoundError(endpoint)
-    req = urllib.request.Request(BASE + endpoint, headers={"User-Agent": "Mozilla/5.0"})
+    url = BASE + endpoint
+    key = os.environ.get("FANTRAX_API_KEY", "").strip()
+    if key:  # seit 15.12.2026 verlangt Fantrax einen API-Key (Single-League-Key der NBAFO-Liga)
+        url += ("&" if "?" in url else "?") + "apiKey=" + urllib.parse.quote(key)
+    req = urllib.request.Request(url, headers={"User-Agent": "nbafo-bot (privater Liga-Hub, github.com/Pizzaratops/NBA-Front-Office)"})
     last = None
     for _ in range(3):
         try:
@@ -54,7 +59,8 @@ def get(endpoint):
                 return json.loads(r.read().decode("utf-8"))
         except Exception as e:  # noqa
             last = e
-    raise last
+    # Key nie in Fehlermeldungen ausgeben
+    raise RuntimeError(f"Fantrax-Abruf fehlgeschlagen ({endpoint.split('?')[0]}): {type(last).__name__}")
 
 
 # Schreibweisen, die zwischen Sheet, Fantrax und ESPN abweichen (normalisiert)
@@ -77,10 +83,14 @@ def fx_name(raw):
 
 
 def main():
+    if not os.environ.get("FANTRAX_LOCAL") and not os.environ.get("FANTRAX_API_KEY", "").strip():
+        print("FANTRAX_API_KEY fehlt (Secret FANTRAX_API_KEY_NBAFO) – Fantrax-Daten bleiben auf dem alten Stand.")
+        return
     info = get(f"getLeagueInfo?leagueId={LEAGUE}")
     standings = get(f"getStandings?leagueId={LEAGUE}")
     ids = get("getPlayerIds?sport=NBA")
     names = {pid: fx_name(v.get("name")) for pid, v in ids.items()}
+    elig = {pid: v.get("position") for pid, v in ids.items() if v.get("position")}
 
     pv = json.load(open(os.path.join(ROOT, "data", "player-values.json"), encoding="utf-8"))
     logs = {norm(n): dict((d, fp) for d, fp in v.get("g", [])) for n, v in pv["players"].items()}
@@ -150,7 +160,7 @@ def main():
             if miss:
                 missing[a] = miss
             if p["n"] == current:
-                roster_now[a] = [{"name": names.get(it["id"], "Fantrax-ID " + it["id"]), "pos": it.get("position"), "status": it.get("status")}
+                roster_now[a] = [{"name": names.get(it["id"], "Fantrax-ID " + it["id"]), "pos": it.get("position"), "pos_all": elig.get(it["id"]), "status": it.get("status")}
                                  for it in r.get("rosterItems", [])]
         complete = datetime.fromisoformat(p["end_utc"]).replace(tzinfo=timezone.utc) < now
         # All-Play je Woche

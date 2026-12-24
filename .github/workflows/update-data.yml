@@ -34,6 +34,8 @@ jobs:
 
       - name: Fantrax (Tabelle, Wochen-Scores, Kader-Abgleich)
         continue-on-error: true
+        env:
+          FANTRAX_API_KEY: ${{ secrets.FANTRAX_API_KEY_NBAFO }}
         run: python3 scripts/sync_fantrax.py
 
       - name: Finanzen & Entlastungs-Trades
