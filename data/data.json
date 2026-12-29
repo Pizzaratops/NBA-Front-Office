@@ -3771,24 +3771,27 @@
           }
         },
         {
-          "name": "Obi Toppin",
+          "name": "Jayden Quaintance",
           "pos": "PF",
-          "sal_26": 7052100,
-          "sal_27": null,
-          "sal_28": null,
-          "sal_29": null,
+          "sal_26": 3746760,
+          "sal_27": 3934098,
+          "sal_28": 4130803,
+          "sal_29": 6580369,
           "sal_30": null,
           "sal_31": null,
-          "qo": null,
-          "bird": "Early",
-          "signed_via": null,
+          "qo": 10140349,
+          "bird": "Full",
+          "signed_via": "1st Round Pick",
           "tradable_alone": false,
           "tradable_agg": false,
           "trade_note": null,
-          "notes": "2024.0",
-          "opt": null,
-          "opt_year": null,
-          "flags": null
+          "notes": "2026.0",
+          "opt": "TO",
+          "opt_year": "2028-29",
+          "flags": {
+            "28": "TO",
+            "29": "TO"
+          }
         },
         {
           "name": "Braden Smith",
@@ -3858,7 +3861,7 @@
           }
         }
       ],
-      "total_salary": 166774059,
+      "total_salary": 163468719,
       "two_way": [
         {
           "name": "David Jones Garcia",
@@ -3881,18 +3884,18 @@
       "exceptions": {
         "tpes": [],
         "taxpayer": false,
-        "cap_room": false,
+        "cap_room": true,
         "hard_cap": null,
         "bae_left": 0,
         "dpe_left": 0,
         "mle_type": "Room MLE",
         "mle_left": 9366000,
         "roster_charge": 0,
-        "cap_space": -1813061
+        "cap_space": 1492278
       },
       "finances": {
         "fo_hard_cap": 217401467,
-        "salary_wo_holds": 166774059,
+        "salary_wo_holds": 163468719,
         "hard_cap_trigger": null,
         "mle_status": "lost",
         "bae_status": "lost",
@@ -4848,27 +4851,24 @@
           "flags": null
         },
         {
-          "name": "Jayden Quaintance",
+          "name": "Obi Toppin",
           "pos": "PF",
-          "sal_26": 3746760,
-          "sal_27": 3934098,
-          "sal_28": 4130803,
-          "sal_29": 6580369,
+          "sal_26": 7052100,
+          "sal_27": null,
+          "sal_28": null,
+          "sal_29": null,
           "sal_30": null,
           "sal_31": null,
-          "qo": 10140349,
-          "bird": "Full",
-          "signed_via": "1st Round Pick",
+          "qo": null,
+          "bird": "Early",
+          "signed_via": null,
           "tradable_alone": false,
           "tradable_agg": false,
           "trade_note": null,
-          "notes": "2026.0",
-          "opt": "TO",
-          "opt_year": "2028-29",
-          "flags": {
-            "28": "TO",
-            "29": "TO"
-          }
+          "notes": "2024.0",
+          "opt": null,
+          "opt_year": null,
+          "flags": null
         },
         {
           "name": "Robert Williams",
@@ -4891,7 +4891,7 @@
           "flags": null
         }
       ],
-      "total_salary": 186008297,
+      "total_salary": 189313637,
       "two_way": [
         {
           "name": "Rocco Zikarsky",
@@ -4937,11 +4937,11 @@
         "mle_type": "Room MLE",
         "mle_left": 0,
         "roster_charge": 0,
-        "cap_space": -21047297
+        "cap_space": -24352637
       },
       "finances": {
         "fo_hard_cap": 217356167,
-        "salary_wo_holds": 186008297,
+        "salary_wo_holds": 189313637,
         "hard_cap_trigger": null,
         "mle_status": "lost",
         "bae_status": "used on Mo Gueye",
@@ -13669,7 +13669,7 @@
     "vet_min_2y": 2449421
   },
   "meta": {
-    "last_updated": "2026-12-29T04:32:04.262458+00:00",
+    "last_updated": "2026-12-29T15:41:33.860649+00:00",
     "source": "Google Sheets (auto-fetch)",
     "teams_count": 30,
     "players_count": 442,
