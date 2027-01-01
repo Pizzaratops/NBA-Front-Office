@@ -1,7 +1,11 @@
 /* Startseite (index.html). Die übrigen Seiten nutzen css/style.css. */
 :root{--bg:#f4f5f8;--card:#fff;--line:#d9dde6;--text:#171a21;--dim:#5b6475;--phi:#0a62b0;--ut:#8a5200;--main:#171a21;--on-main:#fff;
  --hot:#c02a2a;--warm:#a65a00;--ok:#17734a;--money:#2a9d6a;--extra:#7a5bd0;--soft:#eceff5}
-@media (prefers-color-scheme:dark){:root{--bg:#0d0f14;--card:#161a22;--line:#2b313d;--text:#eceff5;--dim:#9aa5b8;--phi:#6db3f5;--ut:#f5b04d;--main:#eceff5;--on-main:#12151b;
+/* Hell/dunkel: Wahl aus MFHFB HQ (data-theme), sonst wie das Gerät */
+:root[data-theme=dark]{color-scheme:dark;--bg:#0d0f14;--card:#161a22;--line:#2b313d;--text:#eceff5;--dim:#9aa5b8;--phi:#6db3f5;--ut:#f5b04d;--main:#eceff5;--on-main:#12151b;
+ --hot:#ff8080;--warm:#f5b04d;--ok:#5fd19c;--money:#2f9d6c;--extra:#8a6ce0;--soft:#1f2530}
+:root[data-theme=light]{color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d0f14;--card:#161a22;--line:#2b313d;--text:#eceff5;--dim:#9aa5b8;--phi:#6db3f5;--ut:#f5b04d;--main:#eceff5;--on-main:#12151b;
  --hot:#ff8080;--warm:#f5b04d;--ok:#5fd19c;--money:#2f9d6c;--extra:#8a6ce0;--soft:#1f2530}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:17px/1.5 'IBM Plex Sans',system-ui,sans-serif;-webkit-text-size-adjust:100%}
