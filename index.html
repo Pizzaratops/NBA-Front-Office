@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <title>NBAFO: Was muss ich tun?</title>
+<script>
+// Hell/dunkel aus MFHFB HQ übernehmen (gleiche Domain, gleicher Speicher), auch beim Umschalten
+(function(){const r=document.documentElement,set=()=>{let t=null;try{t=localStorage.getItem('mfhfb:theme');}catch(e){}if(t==='dark'||t==='light')r.setAttribute('data-theme',t);else r.removeAttribute('data-theme');};set();addEventListener('storage',set);})();
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/start.css">
 </head>
