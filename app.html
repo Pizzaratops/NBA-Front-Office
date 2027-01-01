@@ -10,7 +10,7 @@
 <body>
 <div id="app">
   <div id="topnav">
-    <div class="logo">NBA<span>FO</span></div>
+    <a class="logo" href="index.html" style="text-decoration:none" title="Zur Startseite">← NBA<span>FO</span></a>
     <div class="nav-sep"></div>
     <div class="nav-section-tabs">
       <button class="nav-tab active" onclick="showPage('roster')" id="tab-roster">📋 Roster</button>
@@ -354,5 +354,9 @@
 <script src="js/fa-sl-enhance.js"></script>
 <script src="js/liga.js"></script>
 <script src="js/finance.js"></script>
+<script>
+// Sprung von der Startseite: app.html#trade öffnet gleich den Trade-Rechner
+(function(){const go=()=>{const p=location.hash.slice(1);if(document.getElementById('page-'+p))showPage(p);};addEventListener('hashchange',go);if(document.readyState==='complete')go();else addEventListener('load',()=>setTimeout(go,300));})();
+</script>
 </body>
 </html>

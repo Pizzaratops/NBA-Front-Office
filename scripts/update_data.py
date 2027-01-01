@@ -459,6 +459,40 @@ def parse_ctrlpanel(wb) -> dict:
     return cba
 
 
+def parse_calendar(wb) -> dict:
+    """Liga-Kalender: Kopf „2026/27 FO Calendar“, darunter Datum | Text.
+
+    Das Datum steht mal als echtes Datum, mal als Text („August 1“) im Sheet.
+    Der Kalender läuft von Mai bis März, das Jahr ergibt sich aus dem Kopf.
+    """
+    ws = wb["Calendar"]
+    season, events = None, []
+    for row in ws.iter_rows(values_only=True):
+        cells = [c for c in row if c not in (None, "") and str(c).strip()]
+        if season is None:
+            m = re.search(r"(20\d\d)\s*/\s*\d\d", " ".join(str(c) for c in cells))
+            if m:
+                season = int(m.group(1))
+                continue
+        if len(cells) < 2:
+            continue
+        when, text = cells[0], str(cells[1]).strip()
+        if isinstance(when, datetime):
+            md = when.strftime("%m-%d")
+        else:
+            m = re.match(r"([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})\b", str(when).strip())
+            if not m:
+                continue
+            try:
+                md = datetime.strptime(f"2024 {m.group(1).title()} {m.group(2)}", "%Y %b %d").strftime("%m-%d")
+            except ValueError:
+                continue
+        events.append({"md": md, "text": text})
+    if season is None or len(events) < 5:
+        raise ValueError("Kalender nicht erkannt")
+    return {"season": season, "events": events}
+
+
 def parse_fa26(wb, rostered: dict) -> list:
     """Liest den FA26-Tab komplett aus.
 
@@ -557,6 +591,12 @@ def build_data(wb, existing: dict) -> dict:
     cba = parse_ctrlpanel(wb)
     fas = parse_fa26(wb, rostered)
 
+    try:
+        cal = parse_calendar(wb)
+    except Exception as e:
+        print(f"  ⚠️ Calendar-Tab nicht lesbar, behalte alten Stand: {e}", file=sys.stderr)
+        cal = existing.get("calendar")
+
     my_teams = existing.get("my_teams") or DEFAULT_MY_TEAMS
 
     return {
@@ -565,6 +605,7 @@ def build_data(wb, existing: dict) -> dict:
         "teams": teams,
         "fas": fas,
         "my_teams": my_teams,
+        "calendar": cal,
         "cba": cba or existing.get("cba", {}),
         "meta": {
             "last_updated": datetime.now(timezone.utc).isoformat(),
