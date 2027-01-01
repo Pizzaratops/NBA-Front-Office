@@ -13654,6 +13654,95 @@
     "PHI",
     "UT"
   ],
+  "calendar": {
+    "season": 2026,
+    "events": [
+      {
+        "md": "05-10",
+        "text": "Draft Lottery (results IRL automatically translated to FO)"
+      },
+      {
+        "md": "06-26",
+        "text": "Real-life Draft (approximate)"
+      },
+      {
+        "md": "06-26",
+        "text": "FO slow draft (12h per pick) (approximate)"
+      },
+      {
+        "md": "06-29",
+        "text": "Last day to exercise player option if player will be a restricted free agent"
+      },
+      {
+        "md": "06-29",
+        "text": "Deadline for Team Options and Qualifying Offers"
+      },
+      {
+        "md": "07-20",
+        "text": "End of Summer League, NG contracts for players with 2+ years experience become guaranteed"
+      },
+      {
+        "md": "08-01",
+        "text": "Exceptionally, AUGUST Moratorium (salary cap and market size setting, no trades)"
+      },
+      {
+        "md": "08-03",
+        "text": "Free Agency kicks off = signings become official"
+      },
+      {
+        "md": "08-07",
+        "text": "Last day to withdraw QO's"
+      },
+      {
+        "md": "08-31",
+        "text": "Deadline for stretching waived players"
+      },
+      {
+        "md": "10-20",
+        "text": "Season start (approximate)"
+      },
+      {
+        "md": "10-20",
+        "text": "NG 2nd-rounders in year 2 become guaranteed"
+      },
+      {
+        "md": "10-20",
+        "text": "Deadline for extending contracts and exercising option years on rookie scale contracts"
+      },
+      {
+        "md": "12-15",
+        "text": "Players who signed a contract on or before September 15 can be traded"
+      },
+      {
+        "md": "01-10",
+        "text": "NG 2nd-rounders in year 1 become guaranteed"
+      },
+      {
+        "md": "01-15",
+        "text": "DPE application deadline"
+      },
+      {
+        "md": "02-11",
+        "text": "NBA & NBAFO Trade Deadline (approximate)"
+      },
+      {
+        "md": "02-15",
+        "text": "Play-in Tournament"
+      },
+      {
+        "md": "02-21",
+        "text": "All-Star Game"
+      },
+      {
+        "md": "03-01",
+        "text": "FO Playoffs a.k.a. The Real March Madness"
+      },
+      {
+        "md": "03-28",
+        "text": "FO Champions crowned"
+      }
+    ]
+  },
   "cba": {
     "bae": 5477000,
     "cap": 164961000,
@@ -13669,7 +13758,7 @@
     "vet_min_2y": 2449421
   },
   "meta": {
-    "last_updated": "2027-01-01T03:27:52.413345+00:00",
+    "last_updated": "2027-01-01T11:58:29.542555+00:00",
     "source": "Google Sheets (auto-fetch)",
     "teams_count": 30,
     "players_count": 442,
