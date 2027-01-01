@@ -9,9 +9,19 @@ Exceptions), Free Agents, Trade Calculator/Finder und CBA-Tools. Stand der Doku:
 
 | Datei | Inhalt |
 |---|---|
-| `index.html` | Offseason-Guide (EN/DE), Timeline, Regel-Bibliothek |
+| `index.html` | Startseite seit 01.01.2027: Jetzt, Termine, Geld, Kader, Mehr (`js/start.js`, `js/fristen.js`, `css/start.css`) |
+| `guide.html` | Offseason-Guide (EN/DE) mit den Terminen der echten NBA, früher `index.html` |
 | `app.html` | Roster-App: `js/app.js` + `fa-bidding.js`, `fa-ranking.js`, `fa-sl-enhance.js` |
 | `daten.html` | Datenstatus (letztes Update, Quelle) |
+
+## Startseite
+
+`js/fristen.js` leitet aus Verträgen und Liga-Kalender ab, was bis wann zu tun ist (Options, Qualifying Offers,
+Rookie-Optionen, Verlängerungen, Garantien) und was die Gehaltsgrenzen gerade erlauben. Die Termine stehen im
+Sheet-Tab `Calendar` und landen über `update_data.py` in `data.json → calendar`. Für die Folgesaison gelten
+dieselben Tage als „geschätzt“, bis der neue Kalender im Sheet steht. Achtung: Die Liga weicht von der NBA ab
+(Rookie-Optionen bis 20.10. statt 31.10.).
+Test: `node scripts/test_fristen.js`. Anderes Datum ansehen: `index.html?heute=2027-06-20`.
 
 ## Daten
 
